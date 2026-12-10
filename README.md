@@ -35,10 +35,4 @@
 
 <img src="assets/trajetoria.svg" alt="2023–2026 Desenvolvedor Full Stack na Four Assessoria; 2021–2023 Técnico de Apoio ao Usuário na E & L; 2015–2021 Agente Administrativo na Prefeitura de Cachoeiro de Itapemirim; desde 2014 manutenção de computadores; Sistemas de Informação na Multivix até 2027." width="100%">
 
-<!--
-  Espaço para o seu GIF do rodapé (ex.: o GIF que você escolher).
-  Coloque o arquivo em assets/ e descomente a linha abaixo:
-  <p align="center"><img src="assets/seu-gif.gif" alt="" width="420"></p>
--->
-
 <img src="assets/rodape.svg" alt="Corvo pousado num galho sob a lua vermelha" width="100%">
