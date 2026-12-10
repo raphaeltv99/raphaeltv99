@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" alt="Raphael Teixeira — Desenvolvedor Full Stack · .NET · React · Azure" width="100%">
+<img src="assets/banner-crepusculo.svg" alt="Raphael Teixeira — Desenvolvedor Full Stack · .NET · React · Azure" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/raphael-teixeira-vieira/"><img src="https://img.shields.io/badge/LinkedIn-Raphael%20Teixeira-0b0709?style=for-the-badge&logo=linkedin&logoColor=ff2d3a&labelColor=120a0d" alt="LinkedIn"></a>
