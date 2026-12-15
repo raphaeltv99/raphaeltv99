@@ -44,5 +44,5 @@
 <text x="96" y="150" class="mo fade" font-size="15" fill="#ff2d3a" letter-spacing="3">OLÁ, MEU NOME É</text>
 <text x="94" y="205" class="t fade d2" font-size="58" font-weight="700" letter-spacing="1">Raphael Teixeira<tspan class="r">.</tspan></text>
 <text x="97" y="240" class="m fade d3" font-size="21" font-weight="500" letter-spacing=".5">Desenvolvedor Full Stack · .NET · React · Azure</text>
-<text x="97" y="272" class="d mo fade d4" font-size="14">&gt; silêncio no código, barulho nos resultados<tspan class="r blink">_</tspan></text>
+<text x="97" y="272" class="d mo fade d4" font-size="14">&gt; E se der certo?<tspan class="r blink">_</tspan></text>
 </svg>
